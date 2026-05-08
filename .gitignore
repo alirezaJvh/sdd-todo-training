@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Generated files
+routeTree.gen.ts
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Type checking caches
+.mypy_cache/
+.ruff_cache/
+
+# Test caches
+.pytest_cache/
+coverage/
+.coverage
+
+# uv
+uv.lock
+
+# Logs
+*.log
